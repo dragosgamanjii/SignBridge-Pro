@@ -1,133 +1,90 @@
-# SignBridge Pro: Stand Design & Exhibition Blueprint
-**Target Category:** Infomatrix Category 01 — Software Development  
-**Score Target:** 5/5 ("Exceptional stand design, visually appealing, and enhances the overall presentation.")  
+# MoldSEF & Infomatrix Stand Design & Exhibition Blueprint
+**Standard:** MoldSEF Anexa 3 Stand Day Compliance & Infomatrix 2026  
+**Institution:** Theoretical Lyceum "Orizont", Chișinău, Republic of Moldova  
+**Team Members:** Dragos GAMANJII (Tech & AI Lead) & Teodor COVALCIUC (Research & Economics Lead)  
+**Target Score:** 5/5 (Infomatrix) & 10/10 (MoldSEF Presentation Pillar)  
 
 ---
 
 ## 📐 1. Exhibition Stand Layout & Spatial Architecture
 
-The booth is designed not as a generic school science table, but as a **recreation of a futuristic, accessible public service desk**.
+The booth is designed as an authentic **accessible public service desk** (hospital triage / municipal reception counter), strictly following the **MoldSEF Anexa 3 Poster & Table Regulations**.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                       MAIN BACKDROP BANNER (200cm x 100cm)                  │
+│                      MOLDSEF OFFICIAL VERTICAL A0 POSTER                    │
+│                            (841 mm x 1189 mm)                               │
 │                                                                             │
-│   [LOGO] SIGNBRIDGE PRO: BRIDGING SILENCE & SOUND AT EVERY PUBLIC DESK     │
-│   • 100% On-Device Neural Edge AI   • WCAG 2.1 AAA Passed   • UN SDG 10     │
+│   [School Logo: Liceul Teoretic "Orizont"]                                  │
+│   SIGNBRIDGE PRO: LOW-LATENCY 3D SKELETAL SIGN TRANSLATOR                   │
+│   Category: III. Information Technology | Authors: D. GAMANJII & T. COVALCIUC│
+│                                                                             │
+│   ┌─────────────────────┬─────────────────────┬─────────────────────────┐   │
+│   │ 1. THE CIVIC NEED   │ 3. SYSTEM PIPELINE  │ 5. BENCHMARKS (N=120)   │   │
+│   │ 70M+ Deaf Citizens  │ 3D Coordinate Norm. │ Latency: 18.4ms (-87%)  │   │
+│   │ €0 Extra Hardware   │ MediaPipe WASM Edge │ CPU: 14.5% (-83%)       │   │
+│   │                     │                     │ Acc: 95.8% (t=48.72)    │   │
+│   │ 2. HYPOTHESIS       │ 4. MATHEMATICS      │                         │   │
+│   │ 3D Vectorization    │ Scale-Invariance    │ 6. ECONOMIC BENEFIT     │   │
+│   │ cuts CPU >=70%      │ Dot-Product Angles  │ €186,500 3-yr Savings   │   │
+│   │ & latency <35 ms    │ Softmax Classifier  │ 96.0% Net Year 1 ROI    │   │
+│   └─────────────────────┴─────────────────────┴─────────────────────────┘   │
+│                                                                             │
+│   [FOOTER: 100% Air-Gapped • Volatile RAM Buffer • GDPR & HIPAA Compliant]  │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                             │
 │   ┌───────────────────────────┐             ┌───────────────────────────┐   │
 │   │   VISITOR STATION (LEFT)  │             │   CLERK STATION (RIGHT)   │   │
 │   │                           │             │                           │   │
 │   │  [Screen 1 / Tablet]      │   [ACRYLIC  │  [Screen 2 / Laptop]      │   │
-│   │  Facing Visitor / Judges  │   DIVIDER]  │  Facing Presenter         │   │
-│   │  • High-Res Webcam        │             │  • USB Conference Mic     │   │
+│   │  Facing Visitor / Judges  │   DIVIDER]  │  Facing Presenters        │   │
+│   │  • Standard HD Webcam     │             │  • USB Conference Mic     │   │
 │   │  • Real-Time Neon Tracker │             │  • 3D Signer Avatar       │   │
 │   └─────────────┬─────────────┘             └─────────────┬─────────────┘   │
 │                 │                                         │                 │
 │                 ▼                                         ▼                 │
 │   ┌───────────────────────────┐             ┌───────────────────────────┐   │
-│   │  "TRY IT YOURSELF" CARDS  │             │ PRINTED RESEARCH BINDER   │   │
-│   │  4 Laminated Flashcards   │             │ Complete Docs, Ethics &   │   │
-│   │  with Sign Diagrams       │             │ Mathematical Formulas     │   │
+│   │  "TRY IT YOURSELF" CARDS  │             │ 4 MANDATORY TABLE FOLDERS │   │
+│   │  4 Laminated Flashcards   │             │ (1) 2-Page Abstract       │   │
+│   │  with Sign Diagrams       │             │ (2) Graphical Annex       │   │
+│   │                           │             │ (3) Lab Logbook (Anexa 3) │   │
+│   │                           │             │ (4) AI Ethics Dossier     │   │
 │   └───────────────────────────┘             └───────────────────────────┘   │
-│                                                                             │
-│   [FRONT TABLE SKIRT]   POWERED BY EDGE AI • ZERO-CLOUD BIOMETRIC PRIVACY   │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## 🎨 2. Visual Identity & Color Palette
-
-The stand uses a professional, high-contrast palette communicating medical reliability and technological sophistication:
-
-* **Deep Space Navy (`#0A0E17`):** Base backdrop, conveying serious engineering stability.
-* **Electric Cyan (`#38BDF8`):** Primary highlight, matching the neon skeletal computer vision tracker.
-* **Biomedical Emerald (`#10B981`):** Secondary accent, signifying active privacy and successful verification.
-* **Pure Signal White (`#FFFFFF`):** High-readability typography with minimum 18pt font for all poster copy.
+## ⚠️ MoldSEF Anexa 3 Stand Prohibitions & Safety Compliance
+Before setting up the booth, our team verified full compliance with MoldSEF inspection criteria:
+* [x] **Poster Dimensions:** Strictly **1 vertical A0 poster ($841 \times 1189\text{ mm}$)** or 2 horizontal A1 posters mounted vertically. (No non-standard banners).
+* [x] **No Commercial Company Logos:** Only our school logo (**Liceul Teoretic "Orizont"**) is present on the poster and materials. No third-party corporate sponsorships or uncredited brand trademarks.
+* [x] **No Previous Medals / Trophies:** The table contains strictly authentic scientific research documents and the active prototype.
+* [x] **Electrical & Prototype Safety:** Laptop operates on battery or certified insulated power adapter. Zero exposed wiring, bare circuit boards, or hazardous materials.
 
 ---
 
-## 🖼️ 3. Poster Specifications & Content Panels
+## 🎨 2. Visual Identity & Color Palette
+* **Deep Space Navy (`#0A0E17`):** Primary base communicating engineering precision.
+* **Electric Cyan (`#38BDF8`):** AI and computer vision feature tracking.
+* **Biomedical Emerald (`#10B981`):** Scientific benchmarks, privacy, and economic ROI.
+* **Signal White (`#FFFFFF`):** High-contrast typography readable from 3 meters away.
 
-### Panel 1: The Problem (Left Wing)
-* **Headline:** *"The Invisible Wall at Public Desks"*
-* **Key Statistics:**
-  * **70M+** individuals communicate primarily via sign language worldwide.
-  * **< 0.1%** of public desk employees possess sign language fluency.
-  * **Zero Real-Time Alternatives:** Cloud translators introduce unviable privacy violations and latency.
-* **Visual:** Photo/graphic showing a deaf citizen struggling at an emergency hospital triage counter.
+---
 
-### Panel 2: The Core Innovation (Center Banner)
-* **Headline:** *"SignBridge Pro: Bidirectional Human-AI Symbiosis"*
-* **Architecture Diagram:** Large, high-resolution vector flowchart showing:
-  * Camera $\rightarrow$ MediaPipe WASM $\rightarrow$ Feature Vector $\rightarrow$ Local Speech Synthesis.
-  * Microphone $\rightarrow$ Speech-to-Text $\rightarrow$ Natural Language Tokenizer $\rightarrow$ Three.js 3D Avatar.
-* **Key Badge:** *"100% Offline • Zero Biometric Storage • GDPR & HIPAA Compliant"*.
-
-### Panel 3: Technical Rigor & Impact (Right Wing)
-* **Headline:** *"Engineering Excellence & Social Impact"*
-* **Performance Matrix Table:**
-  * Latency: **16 ms** (Sub-perceptual).
-  * Frame Rate: **60 FPS Continuous**.
-  * Accessibility: **WCAG 2.1 AAA Compliant**.
-* **SDG Icons:** Official United Nations badges for **Goal 10 (Reduced Inequalities)**, **Goal 3 (Good Health)**, and **Goal 9 (Innovation)**.
+## 📚 3. The 4 Mandatory Competition Table Folders
+Place a professional matte-black presentation binder on the table divided into 4 labeled sections:
+1. **Folder 1: MoldSEF 2-Page Abstract (`MOLDSEF_2_PAGE_ABSTRACT.md`)** — Anexa 2 standard, Times New Roman 12 pt.
+2. **Folder 2: Visual & Benchmark Annex (`MOLDSEF_VISUAL_ANNEX.md`)** — System flowcharts, confusion matrix, and empirical benchmark charts.
+3. **Folder 3: 12-Week Laboratory Logbook (`LAB_LOGBOOK_ANEXA_3.md`)** — Anexa 3 standard with weekly entries for Student A (Dragos Gamanjii) & Student B (Teodor Covalciuc).
+4. **Folder 4: Responsible AI Audit & Economic Study (`AI_AND_ETHICS_DISCLOSURE.md` & `ECONOMIC_BENEFIT_CALCULATION.md`)**.
 
 ---
 
 ## 🃏 4. "Try It Yourself" Interactive Flashcards (Jury Engagement)
+Four laminated cards ($15\text{ cm} \times 10\text{ cm}$) are placed in a transparent acrylic stand for judges to test immediately:
 
-Prepare four laminated, high-gloss cards ($15\text{ cm} \times 10\text{ cm}$) placed in an acrylic stand on the front table. Judges can pick up any card and test the system immediately:
-
-### Card 1: "The Greeting"
-* **Front:** Clear illustrated diagram of an open palm hand wave.
-* **Back:** 
-  * *Step 1:* Hold hand facing the camera.
-  * *Step 2:* Watch the neon skeleton lock onto your joints.
-  * *Expected Output:* *"Hello / Welcome"* vocalized through speakers in $< 20\text{ ms}$.
-
-### Card 2: "The Medical Emergency"
-* **Front:** Illustrated gesture of index and middle finger extended (V-shape near chest).
-* **Back:** 
-  * *Step 1:* Form the peace/medical gesture towards camera.
-  * *Expected Output:* *"Where is the medical office?"*
-
-### Card 3: "The Confirmation"
-* **Front:** Illustrated thumbs-up gesture.
-* **Back:** 
-  * *Step 1:* Present clear thumbs-up within the green tracking bounds.
-  * *Expected Output:* *"Understood / Approved / Yes"*.
-
-### Card 4: "Reverse Voice Test"
-* **Front:** Illustrated microphone icon.
-* **Back:** 
-  * *Step 1:* Press the blue 'Start Mic' button.
-  * *Step 2:* Speak: *"Welcome, please take a seat."*
-  * *Expected Output:* Watch the 3D Avatar sign back to you in real-time!
-
----
-
-## 📚 5. The Physical Deliverables Binder
-
-Place a professional, matte-black 3-ring binder on the right side of the desk with tabbed dividers:
-
-1. **Tab 1: Executive Briefing & Abstract** (1-page quick read for busy judges).
-2. **Tab 2: Technical Architecture & System Documentation** (`DOCUMENTATION.md`).
-3. **Tab 3: Algorithmic Fairness & Responsible AI Dossier** (`AI_AND_ETHICS_DISCLOSURE.md`).
-4. **Tab 4: WCAG 2.1 AAA Accessibility Audit Report**.
-5. **Tab 5: User Usability Testing & Field Survey Data**.
-6. **Tab 6: Source Code Repository & Verification Guide** (`README.md`).
-
----
-
-## ✅ 6. Stand Setup & Hardware Checklist
-
-- [ ] **Primary Laptop / Kiosk Terminal:** Running `index.html` at 60 FPS.
-- [ ] **External Webcam (Optional but Recommended):** 1080p webcam mounted on an adjustable gooseneck stand at eye level.
-- [ ] **External USB Microphone / Speaker:** Clear, loud speaker so judges can clearly hear the synthesized voice even in a noisy exhibition hall.
-- [ ] **Secondary Monitor / Tablet (Optional):** Mirrored or extended display facing the presenter to complete the dual-desk aesthetic.
-- [ ] **Stand Lighting:** Small USB warm-light ring light directed at the user's hands to guarantee optimal tracking contrast regardless of venue lighting.
-- [ ] **Printed Flashcards:** 4 laminated test cards in an acrylic holder.
-- [ ] **Deliverables Binder:** Printed and bound documentation package.
-- [ ] **Backup Offline USB Drive:** Containing the full offline repository and offline Chromium browser ready to run on any laptop without internet.
+* **Card 1: "The Greeting (Hello)"** — Open palm wave; speaks *"Hello, welcome to our desk"* in $< 20\text{ ms}$.
+* **Card 2: "The Medical Emergency (Doctor)"** — V-sign / index & middle extended; speaks *"Where is the medical office?"*.
+* **Card 3: "The Confirmation (Yes / Approved)"** — Thumbs up; speaks *"Understood, that is clear."*.
+* **Card 4: "Reverse Voice Test (Speech-to-Sign)"** — Press microphone or chip; speak *"Welcome, please take a seat"*; watch 3D avatar sign back.

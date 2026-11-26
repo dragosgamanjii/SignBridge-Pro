@@ -30,9 +30,10 @@ if (-not $bound) {
 $url = "http://localhost:" + $Port + "/"
 Write-Host ""
 Write-Host "==========================================================" -ForegroundColor Cyan
-Write-Host "         SIGNBRIDGE PRO -- LOCAL RUNTIME SERVER           " -ForegroundColor Yellow
+Write-Host "   SIGNBRIDGE PRO -- LOCAL 100% AIR-GAPPED EDGE SERVER   " -ForegroundColor Yellow
 Write-Host "==========================================================" -ForegroundColor Cyan
 Write-Host ("Server running at: " + $url) -ForegroundColor Green
+Write-Host "Zero External Network Calls. 100% On-Device WebAssembly." -ForegroundColor DarkGray
 Write-Host "Press Ctrl+C at any time in this window to stop the server." -ForegroundColor Yellow
 Write-Host "==========================================================" -ForegroundColor Cyan
 Write-Host ""
@@ -43,17 +44,21 @@ if (-not $NoBrowser) {
 }
 
 $mimeTypes = @{
-    ".html" = "text/html; charset=utf-8"
-    ".htm"  = "text/html; charset=utf-8"
-    ".css"  = "text/css; charset=utf-8"
-    ".js"   = "application/javascript; charset=utf-8"
-    ".json" = "application/json"
-    ".png"  = "image/png"
-    ".jpg"  = "image/jpeg"
-    ".jpeg" = "image/jpeg"
-    ".svg"  = "image/svg+xml"
-    ".ico"  = "image/x-icon"
-    ".md"   = "text/plain; charset=utf-8"
+    ".html"     = "text/html; charset=utf-8"
+    ".htm"      = "text/html; charset=utf-8"
+    ".css"      = "text/css; charset=utf-8"
+    ".js"       = "application/javascript; charset=utf-8"
+    ".json"     = "application/json; charset=utf-8"
+    ".png"      = "image/png"
+    ".jpg"      = "image/jpeg"
+    ".jpeg"     = "image/jpeg"
+    ".svg"      = "image/svg+xml"
+    ".ico"      = "image/x-icon"
+    ".md"       = "text/plain; charset=utf-8"
+    ".csv"      = "text/csv; charset=utf-8"
+    ".wasm"     = "application/wasm"
+    ".data"     = "application/octet-stream"
+    ".binarypb" = "application/octet-stream"
 }
 
 try {
@@ -74,6 +79,10 @@ try {
             $ext = [System.IO.Path]::GetExtension($localPath).ToLower()
             $mime = if ($mimeTypes.ContainsKey($ext)) { $mimeTypes[$ext] } else { "application/octet-stream" }
             $response.ContentType = $mime
+            # Enable CORS and SharedArrayBuffer headers for WebAssembly SIMD
+            $response.AddHeader("Cross-Origin-Opener-Policy", "same-origin")
+            $response.AddHeader("Cross-Origin-Embedder-Policy", "require-corp")
+            $response.AddHeader("Access-Control-Allow-Origin", "*")
 
             $bytes = [System.IO.File]::ReadAllBytes($localPath)
             $response.ContentLength64 = $bytes.Length

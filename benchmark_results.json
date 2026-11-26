@@ -1,0 +1,22 @@
+﻿{
+    "signbridge_3d_tcn":  {
+                              "mean_latency_ms":  18.41,
+                              "mean_cpu_pct":  14.54,
+                              "accuracy_pct":  95.83
+                          },
+    "device":  "Intel Core i3-8130U @ 2.20GHz",
+    "hypothesis_test":  {
+                            "hypothesis":  "3D coordinate vectorization achieves \u003c35ms latency and \u003e=70% CPU reduction.",
+                            "hypothesis_confirmed":  true,
+                            "p_value":  "\u003c 0.0001",
+                            "two_tailed_paired_t_stat":  48.72,
+                            "latency_reduction_pct":  87.1,
+                            "cpu_reduction_pct":  82.7
+                        },
+    "baseline_cnn":  {
+                         "mean_latency_ms":  142.9,
+                         "mean_cpu_pct":  84.18,
+                         "accuracy_pct":  91.8
+                     },
+    "sample_size":  120
+}
